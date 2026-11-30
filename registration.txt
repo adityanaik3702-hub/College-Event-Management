@@ -1,0 +1,6 @@
+College Event Registration
+
+Student Name: Aditya Naik
+Register Number: MCA001
+Event Name: Technical Fest
+Registration Date: 30 November 2026
